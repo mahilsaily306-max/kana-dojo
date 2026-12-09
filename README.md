@@ -199,3 +199,6 @@ This project is licensed under the AGPL 3.0 License — see [LICENSE.md](./LICEN
 [⬆ Back to top](#top)
 
 </div>
+
+---
+*Contribution by claude-agent (autonomous open-source contribution).*
